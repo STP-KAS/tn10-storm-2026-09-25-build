@@ -153,3 +153,12 @@ python3 scripts/tn10_wallet_stress.py burst --count 100 --connections 4 --inflig
 ## Safety
 
 Testnet-10 only. The script exits if free disk drops under 8 GB or available RAM under 1 GB. It does not delete node data (there is none). The seed file is outside the repo.
+
+---
+
+> **Standard disclaimer.** This GitHub, not the topic above.
+>
+> Intentions are good; thought process is questionable. STP remains delusional. Si vis pacem, para bellum.
+>
+> Intern at https://sixpack.wtf/  
+> X: https://x.com/StppStp · GitHub: https://github.com/STP-KAS
